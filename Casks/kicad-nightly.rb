@@ -1,6 +1,6 @@
 cask "kicad-nightly" do
-  version "universal-20261211-0424-6a5d598385"
-  sha256 "10b9978e5983aca1f8967db4e2f5b2ed08b7a981b84bbc6443293290c11baa6c"
+  version "universal-20261212-0515-809d7dcaac"
+  sha256 "ff1b0e9b875eadcad66ff92354e26d26d2153a2b66403ee557e2cab0f2bdb12c"
 
   url "https://downloads.kicad.org/kicad/macos/explore/nightlies/download/kicad-unified-#{version}.dmg",
       verified: "downloads.kicad.org/"
